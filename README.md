@@ -4,7 +4,7 @@
 
 `flu-analyzer` is a workflow launcher that integrates read quality control, preprocessing, and influenza sequence analysis using two Nextflow pipelines:
 
-- [nf-qcflow](https://github.com/xiaoli-dong/qcflow) – read quality control and preprocessing.
+- [nf-qcflow](https://github.com/xiaoli-dong/nf-qcflow) – read quality control and preprocessing.
 - [nf-fluab](https://github.com/xiaoli-dong/nf-fluab) – influenza A and B sequence analysis.
 
 The launcher coordinates both workflows, passes the QC-processed samplesheet to the influenza analysis pipeline, and generates a consolidated master report.
