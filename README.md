@@ -97,6 +97,9 @@ Use `run_flu.sh` to perform routine sample analysis using an existing influenza 
 ### Usage
 
 ```bash
+# activate nf-core-4
+conda activate nf-core-4
+
 # Run the analysis pipeline using production configuration
 bash run_flu.sh samplesheet.csv results/
 
